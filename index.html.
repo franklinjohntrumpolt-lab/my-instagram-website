@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Instagram Website</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>Welcome to My Website</h1>
+
+    <p>Connect with me on Instagram</p>
+
+  </header>
+
+  <main>
+
+    <h2>Follow My Journey</h2>
+
+    <p>Discover my latest updates and photos.</p>
+
+    <a href="https://www.instagram.com/"
+
+       class="instagram-button">
+
+       Follow Me on Instagram
+
+    </a>
+
+  </main>
+
+  <footer>
+
+    <p>Copyright 2026 My Website<
