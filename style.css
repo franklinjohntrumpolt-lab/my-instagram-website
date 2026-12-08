@@ -1,0 +1,47 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8f5fa;
+  color: #29202e;
+  text-align: center;
+}
+
+header {
+  background: linear-gradient(120deg, #833ab4, #fd1d1d, #fcb045);
+  color: white;
+  padding: 65px 20px;
+}
+
+header h1 {
+  font-size: 32px;
+}
+
+main {
+  padding: 60px 20px;
+}
+
+.instagram-button {
+  display: inline-block;
+  background: #e1306c;
+  color: white;
+  padding: 16px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.instagram-button:hover {
+  opacity: 0.8;
+}
+
+footer {
+  background: #29202e;
+  color: white;
+  padding: 25px;
+}
