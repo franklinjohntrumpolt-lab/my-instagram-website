@@ -1,20 +1,229 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Instagram Website</title>
-</head>
-<body>
-  <header>
-    <h1>Welcome to My Website</h1>
-    <p>Connect with me on Instagram</p>
-    <a href="https://www.instagram.com/kari6556695543/">Follow me on Instagram</a>
-  </header>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <main>
-    <h2>My Photos</h2>
-    <img src="jpeg.JPG" alt="My photo" style="max-width:100%; height:auto;">
-  </main>
+<title>My Official Profile</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7fa;
+  color: #242424;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.hero {
+  max-width: 1050px;
+  margin: 65px auto;
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 55px;
+}
+
+.profile-photo {
+  width: 320px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+.intro {
+  max-width: 430px;
+}
+
+.eyebrow {
+  color: #a16b91;
+  font-weight: bold;
+  letter-spacing: 3px;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: 46px;
+  margin-bottom: 18px;
+}
+
+.intro p {
+  color: #666;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.button {
+  display: inline-block;
+  background: #a16b91;
+  color: white;
+  padding: 15px 28px;
+  margin-top: 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #805071;
+  transform: translateY(-2px);
+}
+
+.about {
+  background: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.about h2, .gallery h2 {
+  font-size: 30px;
+  margin-bottom: 18px;
+}
+
+.about p {
+  max-width: 550px;
+  margin: auto;
+  color: #666;
+  line-height: 1.8;
+}
+
+.gallery {
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.gallery img {
+  width: min(90%, 350px);
+  border-radius: 18px;
+  margin-top: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.10);
+}
+
+footer {
+  background: #242424;
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+  line-height: 2;
+}
+
+footer a {
+  color: #e4b8d5;
+  text-decoration: none;
+}
+
+@media(max-width: 700px) {
+  nav {
+    padding: 20px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    margin: 30px auto;
+    gap: 30px;
+  }
+
+  .profile-photo {
+    width: 85%;
+    max-width: 320px;
+    height: 360px;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">MY PROFILE</div>
+  <a href="#about">About Me</a>
+</nav>
+
+<section class="hero">
+
+  <img class="profile-photo"
+       src="jpeg.JPG"
+       alt="My profile photo">
+
+  <div class="intro">
+    <div class="eyebrow">WELCOME TO MY WORLD</div>
+
+    <h1>Your Name</h1>
+
+    <p>
+      Welcome to my official website.
+      A place to share my lifestyle,
+      favorite moments, pictures and updates.
+      Thank you for being part of my journey.
+    </p>
+
+    <a class="button"
+       href="https://www.instagram.com/YOUR_USERNAME/"
+       target="_blank">
+       Follow Me on Instagram
+    </a>
+  </div>
+
+</section>
+
+<section class="about" id="about">
+  <h2>About Me</h2>
+  <p>
+    I believe in living life, making memories,
+    enjoying every moment and connecting
+    with wonderful people.
+    Follow my journey and stay connected.
+  </p>
+</section>
+
+<section class="gallery">
+  <h2>My Photo Gallery</h2>
+  <p>A collection of my favorite moments.</p>
+
+  <img src="jpeg.JPG" alt="Photo gallery">
+</section>
+
+<footer>
+  <p>Connect with me</p>
+  <a href="https://www.instagram.com/YOUR_USERNAME/"
+     target="_blank">Instagram</a>
+  <p>© 2026 Your Name. All rights reserved.</p>
+</footer>
+
 </body>
 </html>
